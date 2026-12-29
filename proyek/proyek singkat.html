@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profil Gw</title>
+
+  <!-- BAGIAN CSS: urusan tampilan -->
+  <style>
+    body { background: #1e1b3a; font-family: Arial; color: white; text-align: center; padding: 30px; }
+    .kartu { background: #2d2960; max-width: 360px; margin: auto; padding: 24px; border-radius: 16px; }
+    img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+    h1 { color: #CECBF6; }
+    .tag { background: #534AB7; padding: 4px 12px; border-radius: 12px; display: inline-block; margin: 2px; }
+    input { padding: 8px; border-radius: 8px; border: none; }
+    button { background: #7F77DD; color: white; border: none; padding: 8px 18px; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+
+<body>
+  <!-- BAGIAN HTML: isi halaman -->
+  <div class="kartu">
+    <img src="foto.jpg" alt="Foto gw">
+    <h1>Nama Lu</h1>
+    <p>Calon siswa PPLG</p>
+    <span class="tag">Menggambar</span>
+    <span class="tag">Roblox</span>
+    <span class="tag">Edit video</span>
+    <hr>
+    <p>Ketik nama lu:</p>
+    <input type="text" id="kotak">
+    <button onclick="sapa()">Sapa</button>
+    <p id="hasil"></p>
+  </div>
+
+  <!-- BAGIAN JAVASCRIPT: urusan aksi -->
+  <script>
+    function sapa() {
+      var nama = document.getElementById("kotak").value;
+      document.getElementById("hasil").innerText = "Halo, " + nama + "!";
+    }
+  </script>
+</body>
+</html>
