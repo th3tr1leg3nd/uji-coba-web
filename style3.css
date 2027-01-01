@@ -1,0 +1,585 @@
+
+/* =========================
+   PENGATURAN DASAR
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #101729;
+  color: #ffffff;
+}
+
+
+/* =========================
+   BAGIAN PROJECT SAYA
+   ========================= */
+
+.project-saya {
+  min-height: 100vh;
+  min-height: 100svh;
+
+  background-color: #101729;
+  color: #ffffff;
+
+  padding: clamp(40px, 7vw, 100px) 24px;
+
+  display: flex;
+  align-items: center;
+}
+
+.wadah-project {
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.tombol-kembali {
+  width: fit-content;
+  margin: 0 0 26px;
+  padding: 10px 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #bdc8dc;
+  background-color: #192640;
+  border: 1px solid #3b5277;
+  border-radius: 7px;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
+}
+
+.tombol-kembali:hover {
+  color: #ffffff;
+  background-color: #f05252;
+  border-color: #f05252;
+  transform: translateX(-3px);
+}
+
+.tombol-kembali:focus-visible {
+  outline: 2px solid #f05252;
+  outline-offset: 4px;
+}
+
+.judul-project {
+  margin: 0 0 16px;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.subjudul-project {
+  margin: 0 0 42px;
+
+  color: #bdc8dc;
+
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  line-height: 1.7;
+}
+
+
+/* =========================
+   DAFTAR PROJECT
+   ========================= */
+
+.daftar-project {
+  list-style: none;
+
+  margin: 0 0 32px;
+  padding: 0;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+.item-project {
+  min-width: 0;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 16px;
+
+  padding: 22px;
+
+  background-color: #192640;
+
+  border: 1px solid #293a59;
+  border-radius: 12px;
+
+  transition:
+    background-color 250ms ease,
+    border-color 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.item-project:hover {
+  background-color: #223455;
+
+  border-color: #f05252;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+.bintang-project {
+  color: #f05252;
+
+  font-size: 2rem;
+  line-height: 1;
+
+  flex-shrink: 0;
+}
+
+.info-project {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 12px;
+}
+
+.nama-project {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.3;
+
+  font-weight: 700;
+}
+
+.link-project {
+  display: inline-block;
+
+  padding: 8px 14px;
+
+  background-color: #263957;
+
+  border: 1px solid #3b5277;
+  border-radius: 6px;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    transform 200ms ease;
+}
+
+.link-project:hover {
+  background-color: #f05252;
+
+  border-color: #f05252;
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+.link-project:focus-visible {
+  outline: 2px solid #f05252;
+  outline-offset: 4px;
+}
+
+
+/* =========================
+   CATATAN ROBLOX
+   ========================= */
+
+.catatan-roblox {
+  max-width: 100%;
+
+  padding: 24px;
+
+  background-color: #192640;
+
+  border: 1px solid #293a59;
+  border-left: 4px solid #f05252;
+
+  border-radius: 10px;
+
+  color: #ffffff;
+
+  transition:
+    background-color 250ms ease,
+    border-color 250ms ease;
+}
+
+.catatan-roblox:hover {
+  background-color: #223455;
+  border-color: #f05252;
+}
+
+.catatan-tebal {
+  margin: 0 0 12px;
+
+  color: #f05252;
+
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.4;
+
+  font-weight: 700;
+}
+
+.catatan-isi {
+  margin: 0;
+
+  color: #bdc8dc;
+
+  font-size: clamp(0.92rem, 1.5vw, 1.05rem);
+  line-height: 1.7;
+}
+
+
+/* =========================
+   BAGIAN KEAHLIAN
+   ========================= */
+
+.keahlian {
+  min-height: 100vh;
+  min-height: 100svh;
+
+  background-color: #101729;
+  color: #ffffff;
+
+  padding: clamp(40px, 7vw, 100px) 24px;
+
+  display: flex;
+  align-items: center;
+}
+
+.wadah-keahlian {
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.label-keahlian {
+  margin: 0 0 14px;
+
+  color: #f05252;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+
+  letter-spacing: 0.16em;
+}
+
+.judul-keahlian {
+  margin: 0 0 16px;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+
+  font-weight: 800;
+}
+
+.deskripsi-keahlian {
+  max-width: 650px;
+
+  margin: 0 0 42px;
+
+  color: #bdc8dc;
+
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  line-height: 1.7;
+}
+
+
+/* =========================
+   GRID SKILL
+   ========================= */
+
+.grid-keahlian {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+
+/* =========================
+   KARTU SKILL
+   ========================= */
+
+.kartu-keahlian {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 20px;
+
+  background-color: #192640;
+
+  border: 1px solid #293a59;
+  border-radius: 12px;
+
+  cursor: default;
+
+  transition:
+    background-color 250ms ease,
+    border-color 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.kartu-keahlian:hover,
+.kartu-keahlian:focus {
+  background-color: #223455;
+
+  border-color: #f05252;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+
+  outline: none;
+}
+
+
+/* =========================
+   GAMBAR LOGO
+   ========================= */
+
+.logo-keahlian {
+  width: 68px;
+  height: 68px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px;
+
+  background-color: #ffffff;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+}
+
+.logo-keahlian img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  transition: transform 250ms ease;
+}
+
+.kartu-keahlian:hover .logo-keahlian img,
+.kartu-keahlian:focus .logo-keahlian img {
+  transform: scale(1.08);
+}
+
+
+/* =========================
+   NAMA DAN DESKRIPSI SKILL
+   ========================= */
+
+.info-keahlian {
+  min-width: 0;
+  flex: 1;
+}
+
+.info-keahlian h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.detail-keahlian {
+  margin: 0;
+
+  max-height: 0;
+
+  opacity: 0;
+  overflow: hidden;
+
+  color: #c5d0e3;
+
+  font-size: 0.88rem;
+  line-height: 1.6;
+
+  transform: translateY(6px);
+
+  transition:
+    max-height 300ms ease,
+    opacity 250ms ease,
+    transform 250ms ease,
+    margin 250ms ease;
+}
+
+.kartu-keahlian:hover .detail-keahlian,
+.kartu-keahlian:focus .detail-keahlian {
+  max-height: 120px;
+
+  opacity: 1;
+
+  margin-top: 8px;
+
+  transform: translateY(0);
+}
+
+
+/* =========================
+   CATATAN BAWAH
+   ========================= */
+
+.catatan-keahlian {
+  margin: 32px 0 0;
+
+  text-align: center;
+
+  color: #8798b5;
+
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+
+/* =========================
+   RESPONSIF TABLET
+   ========================= */
+
+@media (max-width: 768px) {
+
+  .project-saya {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .keahlian {
+    padding: 65px 22px;
+  }
+
+  .daftar-project {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-keahlian {
+    grid-template-columns: 1fr;
+  }
+
+  .item-project {
+    padding: 18px;
+  }
+
+  .kartu-keahlian {
+    padding: 18px;
+  }
+
+  /* Deskripsi skill terlihat pada layar sentuh */
+
+  .detail-keahlian {
+    max-height: 120px;
+
+    opacity: 1;
+
+    margin-top: 8px;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================
+   RESPONSIF HP KECIL
+   ========================= */
+
+@media (max-width: 400px) {
+
+  .project-saya,
+  .keahlian {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .item-project {
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .bintang-project {
+    font-size: 1.6rem;
+  }
+
+  .kartu-keahlian {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .logo-keahlian {
+    width: 55px;
+    height: 55px;
+  }
+
+  .info-keahlian h3 {
+    font-size: 1rem;
+  }
+
+  .detail-keahlian {
+    font-size: 0.82rem;
+  }
+
+}
+
+
+/* =========================
+   PENGURANGAN ANIMASI
+   ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
